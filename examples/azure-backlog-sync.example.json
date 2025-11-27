@@ -1,0 +1,10 @@
+{
+  "azure": {
+    "organization": "your-organization",
+    "project": "your-project",
+    "personalAccessToken": "your-pat-here"
+  },
+  "backlog": {
+    "projectRoot": "."
+  }
+}
