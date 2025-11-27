@@ -290,9 +290,24 @@ bun run bin/cli.ts import 123
 bun run build
 ```
 
+## Acknowledgments
+
+This project integrates with and extends the capabilities of **[Backlog.md](https://github.com/MrLesk/Backlog.md)**, an excellent project management tool created by [MrLesk](https://github.com/MrLesk).
+
+Azure Backlog Sync respects the MIT license of Backlog.md and maintains compatibility with its task format and ecosystem.
+
 ## License
 
 MIT
+
+This project is released under the MIT License. See the [LICENSE](LICENSE) file for full details.
+
+### Attribution
+
+- **Backlog.md** - https://github.com/MrLesk/Backlog.md (MIT License)
+  - Project management via CLI with markdown-based task tracking
+  - YAML frontmatter format for task metadata
+  - Provides the task format that Azure Backlog Sync integrates with
 
 ## Contributing
 
